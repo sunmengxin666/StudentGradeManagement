@@ -1,0 +1,26 @@
+# Visual Studio 2015/2017/2019/2022 忽略文件
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+*.ide/
+
+# 编译结果
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# NuGet 包
+*.nupkg
+packages/
+
+# 临时文件
+*.tmp
+*.cache
+*.log
+*.pdb
+*.exe
+*.dll
+*.config
