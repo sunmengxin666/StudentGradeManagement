@@ -12,6 +12,10 @@ namespace StudentGradeManagement
 
         static void Main(string[] args)
         {
+            // ---------- 1. 加载持久化数据 ----------
+            List<Student> loadedStudents = FileStorageService.Load();
+            studentService = new StudentService(loadedStudents);
+            Console.WriteLine($"已加载 {studentService.Count} 条学生记录。");
             bool exit = false;
             while (!exit)
             {
@@ -81,6 +85,8 @@ namespace StudentGradeManagement
                     Console.ReadKey(true);
                 }
             }
+            var allStudents = studentService.GetAllStudents();
+            FileStorageService.Save(allStudents);
         }
 
         #region 菜单功能方法

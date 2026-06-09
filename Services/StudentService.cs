@@ -180,5 +180,9 @@ namespace StudentGradeManagement.Services
                 Console.WriteLine($"{i + 1}\t{sorted[i].StudentId}\t{sorted[i].Name}\t{sorted[i].TotalScore:F2}");
             }
         }
+        public StudentService(IEnumerable<Student> initialData)
+        {
+            _students = initialData?.ToList() ?? new List<Student>();
+        }
     }
 }
